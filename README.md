@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm StevenCDavenport775
 
-<!--
-**StevenCDavenport775/StevenCDavenport775** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · conversational Romanian
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🗣️ Speaks Polish & Swedish
+- ⚡ Into coffee
+- 🌱 Learning Italian and Finnish
+- 🧪 Exploring web performance
+- 📍 Around Belgrade
+- Loves bouldering
+- Weekends are for side projects and long walks
+- performance
+- databases
+- TypeScript & React
+- Swift & iOS
+- C & Linux
+- JavaScript & React
+- C++
+- Rust & WebAssembly
+- Haskell
